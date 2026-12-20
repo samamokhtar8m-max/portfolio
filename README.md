@@ -1,36 +1,113 @@
-# Sama Mokhtar | Portfolio
+# Sama Mokhtar | Personal Portfolio
 
-Animated personal portfolio of **Sama Mokhtar**, junior full-stack and Flutter developer, currently learning motion graphics.
+Welcome to my personal portfolio! 👋
 
-**Live:** PUT-YOUR-NEW-CLOUDFLARE-LINK-HERE
+I'm **Sama Mokhtar**, a Junior Full-Stack Developer and Flutter Developer with a growing passion for Graphic Design and Motion Graphics.
 
-## What's inside
-- Live previews of websites I built: Décor Studio, Electronics Store Management System, Energy To-Do
-- More projects: Go-Track, Cinema and Hospital APIs, Service Attendance, NeuroFlow (in development), WE CAN
-- Design work: Photoshop posters and Illustrator logo marks
-- Skills, LinkedIn card and contact details
+This portfolio showcases my development projects, creative designs, technical skills, and learning journey.
 
-## Tech
-HTML5, CSS3 and vanilla JavaScript. No framework and no build step. Google Fonts via CDN.
+🌐 **Live Portfolio:** [Visit My Portfolio](https://6b283637e6145b2257d8e052--transcendent-gingersnap-dafe7f.netlify.app)
 
-## Structure
+---
+
+## ✨ What's Inside
+
+### 💻 Development Projects
+A collection of projects showcasing my programming and development skills:
+
+- Décor Studio
+- Electronics Store Management System
+- Energy To-Do
+- Go-Track
+- Cinema API
+- Hospital API
+- Service Attendance System
+- NeuroFlow (In Development)
+- WE CAN
+
+### 🎨 Design & Creative Work
+- Photoshop Poster Designs
+- Illustrator Logo Designs
+- Visual Identity & Branding
+- Creative Design Experiments
+- Motion Graphics (Currently Learning)
+
+### 🚀 About Me
+- Junior Full-Stack Developer
+- Flutter Developer
+- Graphic Design Enthusiast
+- Passionate about learning new technologies and building creative solutions.
+
+### 📬 Connect With Me
+- **Email:** samamokhtar98@gmail.com
+- **LinkedIn:** [Sama Mokhtar](https://www.linkedin.com/in/sama-mokhtar-01719b31a)
+- **GitHub:** [samamokhtar8m-max](https://github.com/samamokhtar8m-max)
+
+---
+
+## 🛠️ Technologies & Tools
+
+- HTML5
+- CSS3
+- JavaScript
+- Flutter
+- Dart
+- Python
+- Adobe Photoshop
+- Adobe Illustrator
+- Motion Graphics
+
+---
+
+## 📂 Project Structure
+
+```text
+portfolio/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+└── assets/
+    ├── photo.jpg
+    ├── logos/
+    ├── work/
+    ├── CV_Developer.docx
+    └── CV_Designer_Motion.docx
 ```
-index.html
-style.css
-script.js
-assets/
-  photo.jpg
-  logos/    Illustrator logo marks
-  work/     Poster designs
-  CV_Developer.docx
-  CV_Designer_Motion.docx
+
+---
+
+## 💻 Run Locally
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/samamokhtar8m-max/portfolio.git
 ```
 
-## Run locally
-Open the folder in VS Code, install the Live Server extension, then right-click `index.html` and choose Open with Live Server.
+2. Open the project folder in VS Code.
+3. Install the Live Server extension.
+4. Right-click `index.html`.
+5. Select **Open with Live Server**.
 
-## Deploy
-Static site. Works on Cloudflare, GitHub Pages, Vercel or Netlify. No build command.
+---
 
-## Contact
-samamokhtar98@gmail.com · [LinkedIn](https://www.linkedin.com/in/sama-mokhtar-01719b31a) · [GitHub](https://github.com/samamokhtar8m-max)
+## 🌍 Deployment
+
+This is a static website built with HTML, CSS, and Vanilla JavaScript.
+
+It can be deployed using:
+
+- Cloudflare Pages
+- Netlify
+- GitHub Pages
+- Vercel
+
+No build command or framework is required.
+
+---
+
+⭐ Thanks for visiting my portfolio!
+
+**Always learning, always creating, always building.**
