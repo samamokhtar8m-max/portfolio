@@ -6,7 +6,8 @@ I'm **Sama Mokhtar**, a Junior Full-Stack Developer and Flutter Developer with a
 
 This portfolio showcases my development projects, creative designs, technical skills, and learning journey.
 
-🌐 **Live Portfolio:** [Visit My Portfolio](https://6b283637e6145b2257d8e052--transcendent-gingersnap-dafe7f.netlify.app)
+🌐 **Live Portfolio:** [Visit My Portfolio](https://6b283637e6145b2257d8e052--transcendent-gingersnap-dafe7f.netlify.app) 
+\\OPEN DATA 
 
 ---
 
